@@ -10,5 +10,8 @@ set(CMAKE_TOOLCHAIN_FILE "$ENV{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake")
 project(${PROJECT_DIR_NAME} LANGUAGES C CXX)
 
 find_package(fmt REQUIRED)
+find_package(Qt6 REQUIRED COMPONENTS Core Widgets)
+
+qt_standard_project_setup()
 
 add_subdirectory("pkgs")
